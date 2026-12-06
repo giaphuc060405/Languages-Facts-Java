@@ -1,0 +1,198 @@
+{
+  "languages": [
+    {
+      "id": "c",
+      "header": {
+        "name": "C",
+        "tagline": "Ngôn ngữ nền tảng của hệ thống máy tính",
+        "year": 1972
+      },
+      "overview": "C là ngôn ngữ biên dịch, cấp thấp vừa phải, cho phép làm việc trực tiếp với bộ nhớ và phần cứng. Điểm mạnh cốt lõi là tốc độ, kích thước chương trình nhỏ gọn và khả năng kiểm soát tài nguyên gần như tuyệt đối. Rất nhiều ngôn ngữ khác (C++, Java, C#, Go, Python...) đều chịu ảnh hưởng từ C.",
+      "popular_applications": [
+        "Nhân hệ điều hành (Linux kernel, Windows kernel) và driver",
+        "Hệ thống nhúng, vi điều khiển, IoT",
+        "Trình biên dịch, cơ sở dữ liệu và thư viện hệ thống (SQLite, Redis...)",
+        "Firmware cho thiết bị điện tử, ô tô, y tế"
+      ],
+      "suitable_for": "Người muốn hiểu máy tính hoạt động ở tầng thấp, sinh viên ngành Điện tử, Kỹ thuật máy tính, và những ai thích tối ưu hệ thống. Đường học khá dốc với người mới vì phải tự quản lý bộ nhớ.",
+      "career_paths": [
+        "Embedded Software Engineer",
+        "Firmware Engineer",
+        "Kỹ sư phát triển driver/kernel",
+        "Kỹ sư hệ thống nhúng ô tô (AUTOSAR)",
+        "Kỹ sư IoT"
+      ],
+      "difficulty": "Cao"
+    },
+    {
+      "id": "java",
+      "header": {
+        "name": "Java",
+        "tagline": "Viết một lần, chạy mọi nơi",
+        "year": 1995
+      },
+      "overview": "Java là ngôn ngữ hướng đối tượng, biên dịch ra bytecode chạy trên máy ảo JVM nên độc lập nền tảng. Điểm mạnh cốt lõi là sự ổn định, hệ sinh thái khổng lồ (Spring, Hibernate...) và khả năng mở rộng cho hệ thống lớn. Java gần như là tiêu chuẩn trong môi trường doanh nghiệp.",
+      "popular_applications": [
+        "Hệ thống backend doanh nghiệp, ngân hàng, tài chính, bảo hiểm",
+        "Ứng dụng Android (song song với Kotlin)",
+        "Hệ thống dữ liệu lớn (Hadoop, Kafka, Spark chạy trên JVM)",
+        "Microservices quy mô lớn"
+      ],
+      "suitable_for": "Người mới bắt đầu muốn một nền tảng OOP bài bản, người hướng tới làm việc tại ngân hàng, tập đoàn, công ty outsourcing. Cú pháp chặt chẽ giúp hình thành tư duy lập trình tốt.",
+      "career_paths": [
+        "Backend Developer",
+        "Java Developer/Engineer",
+        "Software Engineer tại ngân hàng - fintech",
+        "Solutions Architect",
+        "Android Developer"
+      ],
+      "difficulty": "Trung bình"
+    },
+    {
+      "id": "csharp",
+      "header": {
+        "name": "C#",
+        "tagline": "Ngôn ngữ đa năng của hệ sinh thái Microsoft",
+        "year": 2000
+      },
+      "overview": "C# là ngôn ngữ hướng đối tượng hiện đại, chạy trên nền tảng .NET (nay đã đa nền tảng). Điểm mạnh cốt lõi là cú pháp gọn gàng, công cụ phát triển xuất sắc (Visual Studio) và sự linh hoạt, từ web, desktop đến game. Ngôn ngữ tiến hóa nhanh với nhiều tính năng hiện đại như async/await, LINQ.",
+      "popular_applications": [
+        "Phát triển game với Unity",
+        "Web backend và API với ASP.NET Core",
+        "Ứng dụng desktop doanh nghiệp (WPF, WinForms)",
+        "Dịch vụ trên nền tảng đám mây Azure"
+      ],
+      "suitable_for": "Người muốn làm game, người làm việc trong môi trường doanh nghiệp dùng công nghệ Microsoft, và người mới thích công cụ hỗ trợ tốt, ít phải cấu hình.",
+      "career_paths": [
+        "Game Developer (Unity)",
+        ".NET Backend Developer",
+        "Desktop Application Developer",
+        "Azure Cloud Developer",
+        "Kỹ sư phần mềm cho doanh nghiệp"
+      ],
+      "difficulty": "Trung bình"
+    },
+    {
+      "id": "python",
+      "header": {
+        "name": "Python",
+        "tagline": "Ngôn ngữ dễ đọc, dễ học, đa dụng",
+        "year": 1991
+      },
+      "overview": "Python là ngôn ngữ thông dịch bậc cao, cú pháp gần với ngôn ngữ tự nhiên. Điểm mạnh cốt lõi là năng suất cao: viết ít code, làm được nhiều việc nhờ kho thư viện cực lớn. Đây là ngôn ngữ thống trị trong khoa học dữ liệu và AI, đổi lại tốc độ thực thi thấp hơn các ngôn ngữ biên dịch.",
+      "popular_applications": [
+        "Trí tuệ nhân tạo, học máy (PyTorch, TensorFlow, scikit-learn)",
+        "Phân tích và khoa học dữ liệu (Pandas, NumPy)",
+        "Backend web (Django, FastAPI, Flask)",
+        "Tự động hóa, scripting, kiểm thử"
+      ],
+      "suitable_for": "Người mới bắt đầu hoàn toàn, người chuyển ngành từ kinh tế, thống kê, nghiên cứu khoa học, và bất kỳ ai muốn tự động hóa công việc hằng ngày.",
+      "career_paths": [
+        "Data Analyst",
+        "Data Scientist",
+        "Machine Learning/AI Engineer",
+        "Data Engineer",
+        "Backend Developer",
+        "Automation/QA Engineer"
+      ],
+      "difficulty": "Thấp"
+    },
+    {
+      "id": "go",
+      "header": {
+        "name": "Go (Golang)",
+        "tagline": "Đơn giản, nhanh, sinh ra cho hệ thống phân tán",
+        "year": 2009
+      },
+      "overview": "Go do Google phát triển, là ngôn ngữ biên dịch với cú pháp tối giản và biên dịch rất nhanh. Điểm mạnh cốt lõi là xử lý đồng thời (goroutine, channel) hiệu quả và triển khai đơn giản bằng một file thực thi duy nhất. Go cân bằng tốt giữa hiệu năng và độ dễ học.",
+      "popular_applications": [
+        "Microservices và API hiệu năng cao",
+        "Hạ tầng đám mây, DevOps (Docker, Kubernetes đều viết bằng Go)",
+        "Công cụ dòng lệnh (CLI)",
+        "Hệ thống mạng và dịch vụ cần xử lý đồng thời lớn"
+      ],
+      "suitable_for": "Lập trình viên muốn một ngôn ngữ backend hiện đại, gọn nhẹ, người từ Python/JavaScript muốn nâng cấp lên hiệu năng cao hơn, và người làm hạ tầng.",
+      "career_paths": [
+        "Backend Engineer",
+        "Cloud/Platform Engineer",
+        "DevOps/SRE Engineer",
+        "Infrastructure Engineer",
+        "Kỹ sư blockchain backend"
+      ],
+      "difficulty": "Trung bình"
+    },
+    {
+      "id": "rust",
+      "header": {
+        "name": "Rust",
+        "tagline": "Hiệu năng của C++ cùng sự an toàn bộ nhớ",
+        "year": 2015
+      },
+      "overview": "Rust là ngôn ngữ hệ thống biên dịch, đảm bảo an toàn bộ nhớ ngay lúc biên dịch nhờ cơ chế ownership mà không cần bộ thu gom rác. Điểm mạnh cốt lõi là hiệu năng ngang C/C++ nhưng loại bỏ cả một nhóm lỗi nguy hiểm (null pointer, data race, use-after-free). Đường cong học tập khá dốc, nhưng được cộng đồng yêu thích nhiều năm liền.",
+      "popular_applications": [
+        "Phần mềm hệ thống, thành phần hệ điều hành và trình duyệt",
+        "WebAssembly và công cụ hiệu năng cao",
+        "Blockchain, tiền mã hóa",
+        "Hạ tầng mạng, công cụ dòng lệnh, phần mềm cần độ an toàn cao"
+      ],
+      "suitable_for": "Người thích tối ưu hệ thống, lập trình viên C/C++ muốn chuyển sang công cụ an toàn hơn, và người chấp nhận đầu tư thời gian học để có lợi thế dài hạn.",
+      "career_paths": [
+        "Systems Programmer",
+        "Blockchain/Web3 Engineer",
+        "Security Engineer",
+        "Backend Engineer hiệu năng cao",
+        "Embedded Engineer",
+        "Kỹ sư phát triển công cụ hạ tầng"
+      ],
+      "difficulty": "Cao"
+    },
+    {
+      "id": "cpp",
+      "header": {
+        "name": "C++",
+        "tagline": "Sức mạnh tối đa cho phần mềm đòi hỏi hiệu năng",
+        "year": 1985
+      },
+      "overview": "C++ là ngôn ngữ đa mô hình, mở rộng từ C với hướng đối tượng, lập trình tổng quát và nhiều tính năng hiện đại qua các chuẩn C++11/14/17/20/23. Điểm mạnh cốt lõi là hiệu năng cực cao cùng quyền kiểm soát chi tiết phần cứng. Đổi lại, ngôn ngữ phức tạp và đòi hỏi kinh nghiệm để dùng đúng.",
+      "popular_applications": [
+        "Công cụ phát triển game (Unreal Engine) và đồ họa",
+        "Hệ thống tài chính, giao dịch tần suất cao",
+        "Trình duyệt, phần mềm CAD, xử lý đồ họa/âm thanh/video",
+        "Hệ thống nhúng, robot, ô tô tự lái"
+      ],
+      "suitable_for": "Người yêu thích tối ưu hiệu năng, sinh viên thi lập trình thi đấu (competitive programming), và người muốn làm game engine hoặc hệ thống thời gian thực. Không quá lý tưởng làm ngôn ngữ đầu tiên của người mới.",
+      "career_paths": [
+        "Game Engine/Graphics Programmer",
+        "Quantitative Developer (tài chính)",
+        "Embedded/Robotics Engineer",
+        "Autonomous Driving Engineer",
+        "Kỹ sư phần mềm hiệu năng cao"
+      ],
+      "difficulty": "Rất cao"
+    },
+    {
+      "id": "javascript",
+      "header": {
+        "name": "JavaScript",
+        "tagline": "Ngôn ngữ của web",
+        "year": 1995
+      },
+      "overview": "JavaScript là ngôn ngữ thông dịch, chạy được trên trình duyệt lẫn máy chủ (Node.js). Điểm mạnh cốt lõi là bạn có thể dùng một ngôn ngữ cho cả frontend và backend, cùng hệ sinh thái npm lớn nhất thế giới. Thường đi kèm TypeScript để tăng độ an toàn khi dự án lớn dần.",
+      "popular_applications": [
+        "Giao diện web (React, Vue, Angular)",
+        "Backend với Node.js",
+        "Ứng dụng di động đa nền tảng (React Native) và desktop (Electron)",
+        "Ứng dụng web thời gian thực"
+      ],
+      "suitable_for": "Người mới muốn thấy kết quả trực quan ngay, người chuyển ngành muốn vào nghề nhanh, designer muốn biến ý tưởng thành sản phẩm, và người muốn trở thành lập trình viên full-stack chỉ với một ngôn ngữ.",
+      "career_paths": [
+        "Frontend Developer",
+        "Full-stack Developer",
+        "Node.js Backend Developer",
+        "Mobile Developer (React Native)",
+        "Web Developer/Freelancer"
+      ],
+      "difficulty": "Thấp - trung bình"
+    }
+  ]
+}
