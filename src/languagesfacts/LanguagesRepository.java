@@ -11,9 +11,10 @@ public class LanguagesRepository {
         JsonNode root = mapper.readTree(new File("src/resources/Facts.json"));
         JsonNode languagesNode = root.path("languages");
 
-        return mapper.convertValue(
+         return mapper.convertValue(
                 languagesNode,
-                new TypeReference<>() {}
+                new TypeReference<>() {
+                }
         );
     }
 
