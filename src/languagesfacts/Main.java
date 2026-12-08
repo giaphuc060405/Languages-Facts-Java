@@ -1,3 +1,4 @@
 void main() {
-    IO.println("Hello world");
+    Menu menu = new Menu();
+    menu.renderWelcomeScreen();
 }

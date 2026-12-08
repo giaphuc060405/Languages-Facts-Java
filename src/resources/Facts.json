@@ -1,7 +1,7 @@
 {
   "languages": [
     {
-      "id": "c",
+      "id": 1,
       "header": {
         "name": "C",
         "tagline": "Ngôn ngữ nền tảng của hệ thống máy tính",
@@ -25,7 +25,7 @@
       "difficulty": "Cao"
     },
     {
-      "id": "java",
+      "id": 2,
       "header": {
         "name": "Java",
         "tagline": "Viết một lần, chạy mọi nơi",
@@ -49,7 +49,7 @@
       "difficulty": "Trung bình"
     },
     {
-      "id": "csharp",
+      "id": 3,
       "header": {
         "name": "C#",
         "tagline": "Ngôn ngữ đa năng của hệ sinh thái Microsoft",
@@ -73,7 +73,7 @@
       "difficulty": "Trung bình"
     },
     {
-      "id": "python",
+      "id": 4,
       "header": {
         "name": "Python",
         "tagline": "Ngôn ngữ dễ đọc, dễ học, đa dụng",
@@ -98,7 +98,7 @@
       "difficulty": "Thấp"
     },
     {
-      "id": "go",
+      "id": 5,
       "header": {
         "name": "Go (Golang)",
         "tagline": "Đơn giản, nhanh, sinh ra cho hệ thống phân tán",
@@ -122,7 +122,7 @@
       "difficulty": "Trung bình"
     },
     {
-      "id": "rust",
+      "id": 6,
       "header": {
         "name": "Rust",
         "tagline": "Hiệu năng của C++ cùng sự an toàn bộ nhớ",
@@ -147,7 +147,7 @@
       "difficulty": "Cao"
     },
     {
-      "id": "cpp",
+      "id": 7,
       "header": {
         "name": "C++",
         "tagline": "Sức mạnh tối đa cho phần mềm đòi hỏi hiệu năng",
@@ -171,7 +171,7 @@
       "difficulty": "Rất cao"
     },
     {
-      "id": "javascript",
+      "id": 8,
       "header": {
         "name": "JavaScript",
         "tagline": "Ngôn ngữ của web",

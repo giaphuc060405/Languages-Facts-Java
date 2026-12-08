@@ -1,36 +1,39 @@
 public class Languages {
-    private String id;
-    private Object header;
+    public record Header(String name, String tagline, int year) {};
+    private Header header;
+    private int id;
     private String overview;
-    private String[] popular_application;
+    private String[] popular_applications;
     private String suitable_for;
     private String[] career_paths;
     private String difficulty;
 
-    public Languages(String id, Object header, String overview, String[] popular_application, String suitable_for, String[] career_paths, String difficulty) {
-        this.id = id;
+    public Languages() {}
+
+    public Languages(Header header, int id, String overview, String[] popular_applications, String suitable_for, String[] career_paths, String difficulty) {
         this.header = header;
+        this.id = id;
         this.overview = overview;
-        this.popular_application = popular_application;
+        this.popular_applications = popular_applications;
         this.suitable_for = suitable_for;
         this.career_paths = career_paths;
         this.difficulty = difficulty;
     }
 
-    public String getId() {
-        return id;
-    }
-
-    public void setId(String id) {
-        this.id = id;
-    }
-
-    public Object getHeader() {
+    public Header getHeader() {
         return header;
     }
 
-    public void setHeader(Object header) {
+    public void setHeader(Header header) {
         this.header = header;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public String getOverview() {
@@ -41,12 +44,12 @@ public class Languages {
         this.overview = overview;
     }
 
-    public String[] getPopular_application() {
-        return popular_application;
+    public String[] getPopular_applications() {
+        return popular_applications;
     }
 
-    public void setPopular_application(String[] popular_application) {
-        this.popular_application = popular_application;
+    public void setPopular_applications(String[] popular_applications) {
+        this.popular_applications = popular_applications;
     }
 
     public String getSuitable_for() {
