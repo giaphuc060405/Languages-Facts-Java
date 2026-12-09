@@ -11,8 +11,6 @@ public class Menu {
 
     public void renderWelcomeScreen() {
         while (true) {
-            IO.print("\033[H\033[2J");
-            System.out.flush();
             IO.println("=======HẪY CHỌN NGÔN NGỮ MÀ BẠN MUỐN TÌM HIỂU=======");
             IO.println("1.C");
             IO.println("2.Java");
@@ -24,9 +22,17 @@ public class Menu {
             IO.println("8.Javascript");
             IO.println("=====================================================");
             IO.print("Hãy chọn một số (Bấm 0 để thoát chương trình): ");
+
+            if (!scanner.hasNext()) {
+                return;
+            }
+
             if (!scanner.hasNextInt()) {
                 IO.println("Không phải số, vui lòng chọn lại");
+                scanner.next();
+                continue;
             };
+
             int choice = scanner.nextInt();
             if (choice == 0) {
                 IO.println("Tạm biệt bạn! Hẹn gặp lại!");
@@ -34,8 +40,6 @@ public class Menu {
             } else if (choice < 0 || choice > 8) {
                 IO.println("Số không nằm trong phạm vi chương trình. Hãy thử lại!");
             } else {
-                IO.print("\033[H\033[2J");
-                System.out.flush();
                 renderDetailScreen(choice);
             }
         }
@@ -56,12 +60,18 @@ public class Menu {
             IO.println(selected.getHeader().name() + " - " + selected.getHeader().tagline());
             IO.println("Năm ra đời: " + selected.getHeader().year());
             IO.println("======================================");
-            IO.println("Tổng quan: " + selected.getOverview());
-            IO.println("Ứng dụng phổ biến: " + Arrays.toString(selected.getPopular_applications()));
-            IO.println("Ai sẽ phù hợp ? " + selected.getSuitable_for());
-            IO.println("Sự nghiệp: " + Arrays.toString(selected.getCareer_paths()));
-            IO.println("Độ khó: " + selected.getDifficulty());
-            IO.print("Bấm số 9 để quay về ");
+            IO.println("\nTổng quan: " + selected.getOverview());
+            IO.println("\nỨng dụng phổ biến: ");
+            for (int i = 0; i < selected.getPopular_applications().length; i++) {
+                IO.println("- " + selected.getPopular_applications()[i]);
+            }
+            IO.println("\nAi sẽ phù hợp ? " + selected.getSuitable_for());
+            IO.println("\nSự nghiệp: " + Arrays.toString(selected.getCareer_paths()));
+            for (int i = 0; i < selected.getCareer_paths().length; i++) {
+                IO.println("- " + selected.getCareer_paths()[i]);
+            }
+            IO.println("\nĐộ khó: " + selected.getDifficulty());
+            IO.print("\nBấm số 9 để quay về ");
         } while (scanner.nextInt() != 9);
     }
 }

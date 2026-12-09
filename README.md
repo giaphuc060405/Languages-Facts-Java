@@ -4,8 +4,12 @@
 Languages-Fact-Java là một ứng dụng CLI nơi người dùng có thể chọn một trong những ngôn ngữ có sẵn được hiển thị lên hệ thống và tìm kiếm thông tin về ngôn ngữ đó
 
 ## Video demo
+[Bấm vào đây để xem video](https://1drv.ms/v/c/45D6AD3AA5C3439C/IQC80HlXum0pSr4Sl_M-O75WATsTwwSY0PJQ9oQWJZS8ChU?e=43YT3F)
 
 ## Ảnh dự án
+![Trang chủ](src/resources/picture1.png)
+
+![Chi tiết](src/resources/picture2.png)
 
 ## Hướng dẫn cài đặt
 Bước 1: Clone dự án với một trong các lệnh sau
